@@ -1,0 +1,15 @@
+# 2027 US Cybersecurity Jobs & Internships — US Internships
+
+<p align="center">
+  <img src="https://img.shields.io/badge/2%20US%20Jobs-2563EB?style=for-the-badge" alt="2 US Jobs">
+  <img src="https://img.shields.io/badge/Updated-2026--12--09-10B981?style=for-the-badge" alt="Updated 2026-12-09">
+</p>
+
+[Back to 2027 US Cybersecurity Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists)
+
+---
+
+| Company | Position | Location | Salary | Apply | Age |
+|---|---|---|---|---|---|
+| <strong>Illumio</strong> | Security Research, Intern | Sunnyvale, CA | $37/hr | <a href="https://jobs.ashbyhq.com/illumio/09d4895b-6de4-4d22-bbc3-aa45f2b24260/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 49d |
+| <strong>Ibotta</strong> | Information Security Intern | Denver, CO | $27/hr | <a href="https://jobs.ashbyhq.com/ibotta/bc7c532d-931a-40fb-8c6c-b6939dd98582/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 78d |
