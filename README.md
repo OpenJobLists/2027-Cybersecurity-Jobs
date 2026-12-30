@@ -1,7 +1,7 @@
 # 2027 US Cybersecurity Jobs & Internships
 
 <p align="center">
-  <img src="https://img.shields.io/badge/131%20US%20Jobs-2563EB?style=for-the-badge" alt="131 US Jobs">
+  <img src="https://img.shields.io/badge/134%20US%20Jobs-2563EB?style=for-the-badge" alt="134 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Cybersecurity-Jobs&utm_source=github&utm_medium=readme_badge&utm_campaign=2027-Cybersecurity-Jobs">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
@@ -11,14 +11,14 @@
   </a>
 </p>
 
-Daily updated list of US Cybersecurity, Security Engineering, AppSec, SOC, and GRC jobs with direct application links. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:25 UTC) and filtered to US-eligible roles posted within the last 120 days.
+Daily updated list of US Cybersecurity, Security Engineering, AppSec, SOC, and GRC jobs with direct application links. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:34 UTC) and filtered to US-eligible roles posted within the last 120 days.
 
 ### Browse US Positions
 
-- [All US Openings](README.md) (131 active: [Featured Security Employers](#featured-employers), [All Companies](#all-companies))
+- [All US Openings](README.md) (134 active: [Featured Security Employers](#featured-employers), [All Companies](#all-companies))
 - [Internships](INTERNSHIPS.md) (2 active)
 - [New Grad & Entry-Level](NEW_GRAD.md) (2 active)
-- [Remote (US)](REMOTE.md) (38 active)
+- [Remote (US)](REMOTE.md) (39 active)
 - [Closed & Archived](ARCHIVE.md) (0 archived)
 - [Structured JSON Feed](data/jobs.json)
 
@@ -89,6 +89,7 @@ Daily updated list of US Cybersecurity, Security Engineering, AppSec, SOC, and G
 | <strong>Harvey</strong> | Staff Product Security Engineer | San Francisco, CA +1 | $220k–$330k | <a href="https://jobs.ashbyhq.com/harvey/d2aaaa58-eb59-42ba-9a62-ca6ce4cdf206/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 23d |
 | <strong>Crusoe</strong> | Senior Network Engineer | Dallas, TX | - | <a href="https://jobs.ashbyhq.com/Crusoe/5d36a560-f2b1-4588-93d9-fa365794ab07/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
 | <strong>Gen Digital</strong> | Director, Red Team - Penetration Testing | Remote, US | - | <a href="https://jobs.ashbyhq.com/gen-digital/3fc3a53d-45e3-4209-8e3f-409c6a61f5c3/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
+| <strong>Nobullproject</strong> | Director, Information Security | Boston, MA | $160k–$200k | <a href="https://jobs.lever.co/nobullproject/e9d5f8fd-fbc0-4626-bf88-f4691dcec557"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
 | <strong>Onebrief</strong> | Solutions Architect | United States (Remote) | $180k–$220k | <a href="https://jobs.ashbyhq.com/onebrief/d244a8a0-5bb8-4432-bd6a-b75e77a8ccf6/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
 | <strong>Fluidstack</strong> | Director, IT | Austin, TX +3 (Remote) | $344k–$405k | <a href="https://jobs.ashbyhq.com/fluidstack/b79d8339-325d-46d5-aa98-7f0f57eec412/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
 | <strong>Fluidstack</strong> | Security Engineer, Offensive Security | San Francisco, CA +3 (Remote) | $224k–$275k | <a href="https://jobs.ashbyhq.com/fluidstack/a93d6309-d7d5-4e64-885b-baadf576438f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
@@ -104,6 +105,7 @@ Daily updated list of US Cybersecurity, Security Engineering, AppSec, SOC, and G
 | <strong>Gametime United</strong> | Staff Security Engineer (Security & IT Lead) | United States | - | <a href="https://job-boards.greenhouse.io/gametimeunited/jobs/5496450008"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 30d |
 | <strong>Arq</strong> | Security Engineer \| Generalist | New York, NY | - | <a href="https://jobs.ashbyhq.com/ARQ/c16c740c-05c2-4c12-b6bc-03e469052f45/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 32d |
 | <strong>Arq</strong> | Senior Detection Engineer \| SecOps | New York, NY | - | <a href="https://jobs.ashbyhq.com/ARQ/3f714ba2-e37a-471f-aa20-fe86c22d65d4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 32d |
+| <strong>3Y Health</strong> | Cloud Cybersecurity Engineer | Remote, Georgia | - | <a href="https://jobs.ashbyhq.com/3y-health/970decb0-fec4-4f01-9f85-fda23691d201/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 35d |
 | <strong>Abridge</strong> | Senior Infrastructure Security Engineer | San Francisco, CA +1 | $214k–$252k | <a href="https://jobs.ashbyhq.com/Abridge/b55901ff-e42e-44bc-b2ec-c2c40410b6e7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 35d |
 | <strong>Base Power</strong> | Product Security Engineer | Austin, TX | - | <a href="https://jobs.ashbyhq.com/base-power/095df108-3edd-44d5-818e-86283d98705f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 35d |
 | <strong>Applied</strong> | Information Security System Officer (ISSO) | Poway, CA | $125k–$180k | <a href="https://jobs.ashbyhq.com/applied/7a55ee96-e732-4ada-a86c-3fbfb969f8aa/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 36d |
@@ -127,6 +129,7 @@ Daily updated list of US Cybersecurity, Security Engineering, AppSec, SOC, and G
 | <strong>Blitzy</strong> | Staff GRC Specialist | Cambridge, MA | - | <a href="https://jobs.ashbyhq.com/blitzy/76fa66c4-8366-4695-a625-a58377a28ea9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 53d |
 | <strong>Crusoe</strong> | Staff Enterprise Technology Administrator, People Tech | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/Crusoe/3cc4bc08-0b4c-4a58-a8ad-2395d1d47a2b/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 53d |
 | <strong>Compa</strong> | Staff Security Engineer, AI | Irvine, CA +2 | $225k–$275k | <a href="https://jobs.ashbyhq.com/compa/c741cc09-6e01-44ee-99a6-6b3038228fa4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
+| <strong>Planettechnologies</strong> | Cybersecurity Engineer | Washington, DC | - | <a href="https://jobs.lever.co/planettechnologies/e212cbe9-477e-428d-be00-3745894c73a5"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
 | <strong>Civilgrid</strong> | Senior/Staff Security Engineer | Boston, MA | $137k–$222k | <a href="https://jobs.ashbyhq.com/civilgrid/6f556437-92b3-4559-9c54-ea0fac24e726/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 55d |
 | <strong>Cylake Inc</strong> | Information Security Engineer | Sunnyvale, CA | $150k–$250k | <a href="https://jobs.ashbyhq.com/cylake-inc/7686b3aa-ea0b-4ecc-bb99-e57700fff94b/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 55d |
 | <strong>Lambda</strong> | Senior Security Engineer - Product Security | San Francisco, CA +1 | $266k–$395k | <a href="https://jobs.ashbyhq.com/Lambda/140ec386-5d50-4cfb-b24c-eeb2b0c08afc/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 56d |
@@ -153,9 +156,9 @@ Daily updated list of US Cybersecurity, Security Engineering, AppSec, SOC, and G
 | <strong>Fuse</strong> | Security Engineer | San Leandro, CA | - | <a href="https://jobs.ashbyhq.com/Fuse/09f1be75-8a26-49f1-8f32-ada2aa711b3f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 83d |
 | <strong>Illumio</strong> | Senior Engineer, Cloud Security | Sunnyvale, CA | $172k–$198k | <a href="https://jobs.ashbyhq.com/illumio/d6922c0b-15fa-4c80-801f-82e9d78fad02/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 84d |
 | <strong>Audax Group</strong> | Data Security Engineer | Boston, MA | - | <a href="https://job-boards.greenhouse.io/audaxgroup/jobs/4738458005"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 85d |
-| <strong>Applied</strong> | Head of Identity & Access Management | Sunnyvale, CA | $230k–$275k | <a href="https://jobs.ashbyhq.com/applied/f842ce42-b417-41c8-bdaf-30d703fd0664/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 92d |
 | <strong>Generalintuition Medal</strong> | Data Security Engineer | New York, NY | $180k–$300k | <a href="https://jobs.ashbyhq.com/generalintuition-medal/1376c9bf-41c3-4b1e-9247-63ff28cc7ea0/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 92d |
 | <strong>Hipp</strong> | Senior Security Engineer | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/hipp/886a4429-e863-436e-8071-d7ea07e382e8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 92d |
+| <strong>Applied</strong> | Head of Identity & Access Management | Sunnyvale, CA | $230k–$275k | <a href="https://jobs.ashbyhq.com/applied/f842ce42-b417-41c8-bdaf-30d703fd0664/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 93d |
 | <strong>Patreon</strong> | Security Engineer | New York, NY +1 | $170k–$256k | <a href="https://jobs.ashbyhq.com/patreon/95a84e99-4405-4cd1-ade4-13c17dc99293/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 93d |
 | <strong>Cerebras</strong> | ERP Engineer - Business Systems | Sunnyvale, CA | - | <a href="https://jobs.ashbyhq.com/cerebras/61cb76d6-0e5f-43d1-ad2e-a282a84e0d21/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 96d |
 | <strong>Lambda</strong> | Senior Security Engineer - Enterprise Security | Bellevue, WA +2 | $266k–$395k | <a href="https://jobs.ashbyhq.com/Lambda/8d2158d9-9785-4a2a-87ea-5690ff0cabe5/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 97d |
