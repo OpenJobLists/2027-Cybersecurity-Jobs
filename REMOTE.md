@@ -1,14 +1,14 @@
 # 2027 US Cybersecurity Jobs & Internships: Remote (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/38%20US%20Jobs-2563EB?style=for-the-badge" alt="38 US Jobs">
+  <img src="https://img.shields.io/badge/39%20US%20Jobs-2563EB?style=for-the-badge" alt="39 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Cybersecurity-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Cybersecurity-Jobs&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Cybersecurity Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Cybersecurity Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -25,6 +25,7 @@
 | <strong>Fluidstack</strong> | Security Engineer, Offensive Security | San Francisco, CA +3 (Remote) | $224k–$275k | <a href="https://jobs.ashbyhq.com/fluidstack/a93d6309-d7d5-4e64-885b-baadf576438f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
 | <a href="https://1password.com"><strong>1Password</strong></a> | Security Engineer, Threat Intelligence | Remote, US | - | <a href="https://jobs.ashbyhq.com/1password/7b906b85-554c-4fbd-9d53-371e21aa882e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 29d |
 | <strong>ASSYST, Inc.</strong> | Microsoft 365 & Purview Security Engineer (Technical Lead) | Remote (Washington, DC) | - | <a href="https://job-boards.greenhouse.io/assystinc/jobs/4526454009"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 30d |
+| <strong>3Y Health</strong> | Cloud Cybersecurity Engineer | Remote, Georgia | - | <a href="https://jobs.ashbyhq.com/3y-health/970decb0-fec4-4f01-9f85-fda23691d201/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 35d |
 | <strong>Junipersquare</strong> | Staff Security Operations Engineer | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/junipersquare/955d18c4-6f1e-4822-98f3-099e23d1c048/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 35d |
 | <strong>Ashby</strong> | Senior Security Engineer - Corporate Security | Remote, US | $178k–$250k | <a href="https://jobs.ashbyhq.com/Ashby/7fed418d-d75b-40a8-be4c-a73160c79510/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 39d |
 | <strong>Junipersquare</strong> | Director, Security Operations Engineering | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/junipersquare/203f7a7a-bde6-4f44-9841-16e16f658c65/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
